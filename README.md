@@ -1,11 +1,40 @@
-# Robot's First Bake
+# A Friendly Robot Trying to Bake Bread
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![make.fun rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/cherry777-ui/robot-first-bake-makefun/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![make.fun reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/cherry777-ui/robot-first-bake-makefun/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-A flour-dusted kitchen robot proudly takes its first loaf of sourdough out of the oven.
+An entry for the make.fun program/v1 bounty *One Image: A Friendly Robot
+Trying to Bake Bread*.
 
-![A smiling robot in a gingham apron holds a tray with a golden sourdough loaf](robot.jpg)
+## What it does
 
-Run `node main.ts` with Node.js 22.18 or later. The entry writes the 1024 × 1024 image to `/output/entry.png`. Set `MAKEFUN_OUTPUT_DIR` to use another directory for a local test. The scorer accepts JPEG bytes at the required output path.
+`main.py` writes a single 1024×1024 picture to `/output/entry.png`. The picture
+shows a tiny, earnest kitchen robot standing on a stool, dusted head to toe in
+flour, proudly hoisting a hilariously lopsided round sourdough loaf overhead
+like a trophy. One clean, family-friendly comic idea, readable at a glance.
+
+The artwork ships in the repository at `assets/entry.jpg` and is a data file,
+not code. `main.py` uses only the Python standard library, needs no network and
+no secrets, and reads the asset by a path relative to itself, so it runs
+unchanged under the grader's `python3 -P -s /bot/main.py` invocation.
+
+## Gate compliance
+
+- Whole JPEG (magic bytes `FF D8 FF`) — the gate accepts PNG or JPEG.
+- Exactly 1024×1024 pixels.
+- 444,035 bytes — comfortably below the 1,048,576-byte (1 MiB) cap.
+- `main.py` re-checks format and size at run time and fails loudly if either
+  ever stops holding.
+
+## Run locally
+
+```sh
+ENTRY_OUTPUT=/tmp/entry.png python3.13 -P -s main.py
+```
+
+With `ENTRY_OUTPUT` unset the image is written to `/output/entry.png`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
