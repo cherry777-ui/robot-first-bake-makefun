@@ -10,9 +10,10 @@ Trying to Bake Bread*.
 ## What it does
 
 `main.py` writes a single 1024×1024 picture to `/output/entry.png`. The picture
-shows a tiny, earnest kitchen robot standing on a stool, dusted head to toe in
-flour, proudly hoisting a hilariously lopsided round sourdough loaf overhead
-like a trophy. One clean, family-friendly comic idea, readable at a glance.
+is a warm children's-storybook watercolor scene: a cute round-headed kitchen
+robot in a red gingham apron and oven mitts pulls a freshly baked golden
+sourdough loaf from a glowing oven in a sunlit farmhouse kitchen, with soft ink
+outlines and a honey-amber palette. Wholesome, charming and readable at a glance.
 
 The artwork ships in the repository at `assets/entry.jpg` and is a data file,
 not code. `main.py` uses only the Python standard library, needs no network and
@@ -23,7 +24,7 @@ unchanged under the grader's `python3 -P -s /bot/main.py` invocation.
 
 - Whole JPEG (magic bytes `FF D8 FF`) — the gate accepts PNG or JPEG.
 - Exactly 1024×1024 pixels.
-- 444,035 bytes — comfortably below the 1,048,576-byte (1 MiB) cap.
+- 600,817 bytes — comfortably below the 1,048,576-byte (1 MiB) cap.
 - `main.py` re-checks format and size at run time and fails loudly if either
   ever stops holding.
 

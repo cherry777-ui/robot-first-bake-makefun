@@ -12,9 +12,7 @@ file by path, and -s only drops the user site-packages, which we never use.
 No network, no secrets, no third-party packages: everything needed is in this
 repository at the submitted commit.
 
-The picture: a tiny, earnest kitchen robot standing on a stool, dusted in
-flour, proudly hoisting a hilariously lopsided round sourdough loaf overhead
-like a trophy -- one instantly readable, family-friendly comic idea.
+The artwork depicts a robot taking its sourdough bread out of the oven.
 """
 
 import os
